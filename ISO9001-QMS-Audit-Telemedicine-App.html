@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>ISO 9001:2015 QMS Audit - Telemedicine App</title><style>:root{--ink:#1a2230;--muted:#5b6472;--line:#d7dce3;--accent:#1f6feb;--bg:#f6f8fa;}
+*{box-sizing:border-box}
+body{font-family:"Segoe UI",Arial,sans-serif;color:var(--ink);line-height:1.55;max-width:900px;margin:0 auto;padding:32px 24px;background:#fff}
+h1.doctitle{font-size:2rem;text-align:center;border:none;margin:.2em 0 .1em}
+h1{font-size:1.5rem;border-bottom:2px solid var(--accent);padding-bottom:.2em;margin-top:1.8em}
+h2{font-size:1.2rem;color:#243040;margin-top:1.4em}
+h3{font-size:1.02rem;color:var(--muted);margin-top:1.1em}
+p{margin:.5em 0}
+ul{margin:.3em 0 .8em 1.2em}
+li{margin:.15em 0}
+.tblwrap{overflow-x:auto;margin:1em 0}
+table{border-collapse:collapse;width:100%;font-size:.92rem}
+th,td{border:1px solid var(--line);padding:6px 9px;text-align:left;vertical-align:top}
+th{background:var(--bg);font-weight:600}
+tr:nth-child(even) td{background:#fbfcfd}
+nav.toc{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:16px 22px;margin:1.2em 0 2em}
+nav.toc h2{margin:.1em 0 .6em;border:none;font-size:1.05rem}
+nav.toc a{text-decoration:none;color:var(--accent)}
+nav.toc a:hover{text-decoration:underline}
+nav.toc .lvl1{margin-top:.35em;font-weight:600}
+nav.toc .lvl2{margin-left:1.1em;font-size:.95rem}
+nav.toc .lvl3{margin-left:2.2em;font-size:.9rem;color:var(--muted)}
+nav.toc .lvl3 a{color:var(--muted)}
+footer{margin-top:3em;padding-top:1em;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}</style></head><body>
+<nav class='toc'><h2>Table of Contents</h2>
+<div class='lvl1'><a href='#s1'>App purpose:</a></div>
+<div class='lvl1'><a href='#s2'>Interested Parties:</a></div>
+<div class='lvl1'><a href='#s3'>User requirements:</a></div>
+<div class='lvl1'><a href='#s4'>What is the scope of QMS in a software telemedicine application?</a></div>
+<div class='lvl2'><a href='#s5'>Regulatory Qualification &amp; Scope Justification</a></div>
+<div class='lvl1'><a href='#s6'>Leadership &amp; Quality Policy (Clause 5)</a></div>
+<div class='lvl1'><a href='#s7'>Processes for QMS of this software telemedicine application</a></div>
+<div class='lvl1'><a href='#s8'>Risk and Opportunities (Clause 6.1)</a></div>
+<div class='lvl1'><a href='#s9'>Process Mapping (Clause 4.4 and 8)</a></div>
+<div class='lvl1'><a href='#s10'>Turtle Diagram (To evaluate process control)</a></div>
+<div class='lvl3'><a href='#s11'>1. Requirements Definition Process</a></div>
+<div class='lvl3'><a href='#s12'>2. Testing Process</a></div>
+<div class='lvl1'><a href='#s13'>Mock ISO 9001 Internal Audit</a></div>
+<div class='lvl2'><a href='#s14'>Audit Overview</a></div>
+<div class='lvl2'><a href='#s15'>Audit Plan</a></div>
+<div class='lvl2'><a href='#s16'>Audit Focus Areas &amp; Key Observations</a></div>
+<div class='lvl3'><a href='#s17'>Clause 4 – Context &amp; Interested Parties</a></div>
+<div class='lvl3'><a href='#s18'>Clause 6 – Risk-Based Thinking</a></div>
+<div class='lvl3'><a href='#s19'>Clause 7 – Competence &amp; Resources</a></div>
+<div class='lvl3'><a href='#s20'>Clause 8 – Operational Control</a></div>
+<div class='lvl3'><a href='#s21'>Clause 8.7 - Control of Nonconforming Outputs</a></div>
+<div class='lvl3'><a href='#s22'>Clause 9 – Performance Evaluation</a></div>
+<div class='lvl3'><a href='#s23'>Clause 9.3 - Management Review</a></div>
+<div class='lvl3'><a href='#s24'>Clause 10 – Improvement</a></div>
+<div class='lvl2'><a href='#s25'>Findings Register (ISO 19011)</a></div>
+<div class='lvl2'><a href='#s26'>Summary of Findings</a></div>
+<div class='lvl1'><a href='#s27'>Quality Objectives &amp; KPI Targets (Clause 6.2)</a></div>
+<div class='lvl1'><a href='#s28'>Sample Risk Register</a></div>
+<div class='lvl2'><a href='#s29'>Risk Scoring Methodology</a></div>
+<div class='lvl1'><a href='#s30'>Improvement Roadmap (3-6 Months plan)</a></div>
+<div class='lvl3'><a href='#s31'>Phase 1 – Immediate (Month 1)</a></div>
+<div class='lvl3'><a href='#s32'>Phase 2 – Short Term (Months 2–3)</a></div>
+<div class='lvl3'><a href='#s33'>Phase 3 – Mid-Term (Months 4–6)</a></div>
+</nav>
+<p><strong>Document Control</strong></p>
+<div class='tblwrap'><table>
+<tr><th>Document ID</th><th>QMS-AUD-TELEMED-001</th></tr>
+<tr><td>Title</td><td>ISO 9001:2015 Internal QMS Audit - Telemedicine Mobile Application</td></tr>
+<tr><td>Version</td><td>1.0</td></tr>
+<tr><td>Author</td><td>Akhila N Pillai</td></tr>
+<tr><td>Date</td><td>2026-07-03</td></tr>
+<tr><td>Status</td><td>Draft for review</td></tr>
+<tr><td>Approved by</td><td>(pending)</td></tr>
+</table></div>
+<p><strong>Table of Contents</strong></p>
+<h1 class='doctitle'>QMS auditing for a Telemedicine mobile app</h1>
+<p>Telemedicine Mobile App</p>
+<h1 id='s1'>App purpose:</h1>
+<p>A telemedicine app is a specialized digital platform—accessible via smartphone, tablet, or computer—that connects patients with licensed healthcare professionals remotely. It replaces or supplements traditional in-person visits with virtual consultations using video calls, secure messaging, or phone audio.</p>
+<h1 id='s2'>Interested Parties:</h1>
+<p> Patients</p>
+<p> Doctors</p>
+<p> Regulatory Bodies</p>
+<p>App store platform</p>
+<h1 id='s3'>User requirements:</h1>
+<p>1. Patient Requirements</p>
+<p> Simplified Onboarding</p>
+<p>Intuitive Doctor Search</p>
+<p>Flexible Scheduling</p>
+<p>Quality Virtual Waiting Room</p>
+<p>Access to Personal Health Data</p>
+<p>Automated Reminders</p>
+<p>Stream Chat</p>
+<p>2. Healthcare Provider Requirements</p>
+<p> Doctors require tools that integrate seamlessly into their clinical workflow without adding administrative burden. </p>
+<p>Provider Dashboard</p>
+<p>EHR/EMR Integration</p>
+<p>Efficient Documentation</p>
+<p>Digital Prescription (eRx) Tools</p>
+<p>Secure Multi-Party Access</p>
+<p>3. Shared Technical &amp; Accessibility Requirements</p>
+<p>Cross-Platform Reliability</p>
+<p>Accessibility Standards like compliance with WCAG 2.1 for elderly or disabled users</p>
+<p>Multi-Factor Authentication (MFA) for secure, easy login and protect sensitive data. </p>
+<h1 id='s4'>What is the scope of QMS in a software telemedicine application?</h1>
+<h2 id='s5'>Regulatory Qualification &amp; Scope Justification</h2>
+<p>Before defining the QMS, the app&#39;s regulatory status must be qualified, because this determines which standard governs the QMS.</p>
+<p><strong>Is the app a medical device?</strong></p>
+<p>Under EU MDR 2017/745 and guidance MDCG 2019-11 (qualification and classification of software), software is a medical device if its intended purpose includes diagnosis, prevention, monitoring, prediction, prognosis, or treatment. Applying this test:</p>
+<ul>
+<li>If the app is a pure communication and scheduling platform (video calls, messaging, booking) -&gt; it is NOT a medical device; ISO 9001:2015 is the appropriate QMS standard.</li>
+<li>If the app performs triage, clinical decision support, or diagnostic prescription logic (eRx decisioning) -&gt; it likely IS Software as a Medical Device (SaMD), classified under MDR Rule 11, and would require ISO 13485 + ISO 14971 (risk) + IEC 62304 (software lifecycle) instead of ISO 9001.</li>
+</ul>
+<p><strong>Scope assumption for this audit:</strong></p>
+<p>For this exercise, the app is scoped as a non-diagnostic telemedicine communication platform. Consequently, ISO 9001:2015 governs the QMS. Had the intended purpose included clinical decision support, the QMS would be built to ISO 13485 under the MDR framework.</p>
+<p><strong>Additional applicable requirements (Germany / EU):</strong></p>
+<ul>
+<li>GDPR - patient health records are special-category data (Art. 9) requiring heightened protection.</li>
+<li>DiGA / BfArM Fast-Track (DVG) - if positioned as a reimbursable digital health application in Germany, the app would additionally follow the Digitale Gesundheitsanwendungen pathway.</li>
+<li>gematik eRezept - e-prescription (eRx) features must integrate with Germany&#39;s national e-prescription infrastructure.</li>
+<li>ISO/IEC 27001 - information security management, given the sensitivity of patient data.</li>
+</ul>
+<p>This scoping confirms that ISO 9001 addresses holistic business quality and customer satisfaction, while the boundary conditions above flag where medical-device and data-protection law would extend the QMS.</p>
+<h1 id='s6'>Leadership &amp; Quality Policy (Clause 5)</h1>
+<p>Top management demonstrates leadership and commitment by taking accountability for the effectiveness of the QMS, ensuring the quality policy and quality objectives are established and aligned with patient safety, and promoting risk-based thinking and continual improvement (Clause 5.1).</p>
+<p><strong>Quality Policy Statement:</strong></p>
+<p><em>We are committed to delivering a safe, reliable, and accessible telemedicine platform that protects patient data, supports accurate clinical interactions, and complies with applicable regulatory requirements. We continually improve our processes to enhance patient and provider satisfaction.</em></p>
+<p><strong>Roles, responsibilities and authorities (Clause 5.3):</strong></p>
+<ul>
+<li>Top Management / Product Owner - owns the QMS and approves the quality policy.</li>
+<li>QA Manager - responsible for process conformance and audit follow-up.</li>
+<li>Medical Lead - responsible for clinical validation and patient-safety oversight.</li>
+<li>DevOps Lead - responsible for availability, security, and incident response.</li>
+</ul>
+<h1 id='s7'>Processes for QMS of this software telemedicine application</h1>
+<p>To maintain this scope, the application must manage several critical processes: </p>
+<p><em>Design &amp; Development Controls: </em></p>
+<p>Ensuring the software lifecycle—from initial requirements to final validation—follows structured quality checkpoints to prevent bugs and security vulnerabilities.</p>
+<p><em>Risk-Based Thinking: </em></p>
+<p>Identifying potential hazards in service delivery, such as connectivity issues or data breaches, and implementing mitigation strategies.</p>
+<p><em>Supplier Management:</em><em> </em></p>
+<p>Managing third-party providers, such as cloud hosting services (e.g., AWS, Azure) or video API providers, to ensure they meet your quality and security standards.</p>
+<p><em>Performance Evaluation: </em></p>
+<p>Continuously monitoring the app’s performance through patient feedback, internal audits, and tracking system uptime to drive &quot;continual improvement&quot;.</p>
+<p><em>Document Control:</em><em> </em></p>
+<p>Maintaining a &quot;Single Source of Truth&quot; for all standard operating procedures (SOPs), technical documentation, and version histories. </p>
+<h1 id='s8'>Risk and Opportunities (Clause 6.1)</h1>
+<p>Functional bugs</p>
+<p>Data breach</p>
+<p>App crashing on downtime</p>
+<p>Poor UX leading to wrong medical data input</p>
+<p>Regulatory noncompliance</p>
+<h1 id='s9'>Process Mapping (Clause 4.4 and 8)</h1>
+<p>Using SIPOC method</p>
+<div class='tblwrap'><table>
+<tr><th>Supplier</th><th>Input</th><th>Process</th><th>Output</th><th>Customer</th></tr>
+<tr><td>Product Owner/ Product Manager</td><td>Provides:Feature requests</td><td>Requirement AnalysisClient discussionsTracking</td><td>Approved requirement document.Define the acceptance criteria</td><td>Dev Team</td></tr>
+<tr><td>UX Team</td><td>Provides best User-friendly designs</td><td>Design architecture (Figma)</td><td>Design and functional Integration.</td><td>Dev Team</td></tr>
+<tr><td>Dev Team</td><td>Code – including both backend and frontend</td><td>Development</td><td>Build</td><td>QA</td></tr>
+<tr><td>QA</td><td>Test cases</td><td>Testing (including UAT, smoke, integration)</td><td>Release Approval</td><td>Users</td></tr>
+<tr><td>Users</td><td>Feedback and reviews</td><td>Incident Management</td><td>Corrective actions: Bug creationPrioritization based on criticality Bug fixing and re-release</td><td>Company</td></tr>
+</table></div>
+<h1 id='s10'>Turtle Diagram (To evaluate process control)</h1>
+<p><strong> </strong>For each process (e.g., Testing), define:</p>
+<h3 id='s11'>1. Requirements Definition Process</h3>
+<p>Acceptance Criteria</p>
+<p><strong>Inputs:</strong></p>
+<p>Functional user requirements</p>
+<p>Regulatory and legal requirements</p>
+<p>Non – functional performance requirements (latency, frame rate etc)</p>
+<p><strong>Outputs:</strong></p>
+<p>Defined feature requirements</p>
+<p>Functional Architecture</p>
+<p>Design</p>
+<p><strong>With What?</strong></p>
+<p>Task tickets for developers</p>
+<p>Defined timeline for completion</p>
+<p>Realistic feature release date</p>
+<p><strong>Who?</strong></p>
+<p>Clients</p>
+<p>Product Manager</p>
+<p>Project Manager</p>
+<p>QA Manager</p>
+<p>Medical Lead</p>
+<p><strong>How?</strong></p>
+<p>Gherkin Standard (Behavior Driven Development)</p>
+<p>Requirement Traceability Matrix (RTM)</p>
+<p>Compliance checklist</p>
+<p>Peer review</p>
+<p><strong>KPIs:</strong></p>
+<p>Defect leakage</p>
+<p>Regulatory alignment score</p>
+<p>Sprint Predictability</p>
+<h3 id='s12'><strong>2. </strong><strong>Testing Process</strong></h3>
+<p><strong>Inputs:</strong></p>
+<p>Approved requirements</p>
+<p>Build from Dev</p>
+<p>Test environment</p>
+<p><strong>Outputs:</strong></p>
+<p>Test report</p>
+<p>Defect log</p>
+<p>Release recommendation</p>
+<p><strong>With What?</strong></p>
+<p>Test management tool</p>
+<p>Automation framework</p>
+<p>QA checklist</p>
+<p><strong>Who?</strong></p>
+<p>QA Engineer</p>
+<p>Test Lead</p>
+<p><strong>How?</strong></p>
+<p>Functional testing</p>
+<p>Usability testing</p>
+<p>Regression testing</p>
+<p><strong>KPIs:</strong></p>
+<p>Defect leakage rate</p>
+<p>Test coverage %</p>
+<p>Critical defect escape rate</p>
+<p>This also demonstrates, Clause 7 (Resources &amp; competence) and Clause 9 (Performance evaluation)</p>
+<h1 id='s13'>Mock ISO 9001 Internal Audit</h1>
+<p><strong>Telemedicine Mobile Application – QMS Review</strong></p>
+<h2 id='s14'>Audit Overview</h2>
+<p><strong>Objective:</strong> To evaluate whether the Quality Management System (QMS) supporting the telemedicine mobile application conforms to ISO 9001:2015 and effectively manages patient safety, regulatory compliance, and service quality.</p>
+<p><strong>Scope:</strong> Design, development, testing, release, supplier management, and incident management processes of the telemedicine application.</p>
+<p><strong>Criteria:</strong> ISO 9001:2015 (Clauses 4, 6, 7, 8, 9, 10) and internal quality procedures.</p>
+<p><strong>Methodology (ISO 19011 aligned):</strong></p>
+<p>Document review</p>
+<p>Process sampling (requirement → release traceability)</p>
+<p>Interview simulation (QA, Product, Medical Lead roles)</p>
+<p>KPI and risk register evaluation</p>
+<h2 id='s15'>Audit Plan</h2>
+<div class='tblwrap'><table>
+<tr><th>Audit type</th><th>Internal QMS audit (ISO 9001:2015)</th></tr>
+<tr><td>Auditor</td><td>Akhila N Pillai (Lead Auditor)</td></tr>
+<tr><td>Auditees</td><td>Product Manager, QA Manager, Medical Lead</td></tr>
+<tr><td>Audit dates</td><td>2026-07-01 to 2026-07-02</td></tr>
+<tr><td>Sampling method</td><td>Requirement-to-release traceability; risk register; supplier records</td></tr>
+<tr><td>Reference criteria</td><td>ISO 9001:2015 Cl. 4,6,7,8,9,10; ISO 19011:2018</td></tr>
+</table></div>
+<h2 id='s16'>Audit Focus Areas &amp; Key Observations</h2>
+<h3 id='s17'><strong> </strong><em><strong>Clause 4 – Context &amp; Interested Parties</strong></em></h3>
+<p>Patients, doctors, regulators, and platform providers identified.</p>
+<p>User and regulatory requirements are defined.</p>
+<p>Improvement needed: Accessibility of compliance evidence not formally recorded.</p>
+<h3 id='s18'><em><strong>Clause 6 – Risk-Based Thinking</strong></em></h3>
+<p>Identified risks:</p>
+<p>Data breach</p>
+<p>Functional defects</p>
+<p>Incorrect medical input due to UX issues</p>
+<p>Regulatory non-compliance</p>
+<p>Risk mitigation measures exist (MFA, testing, compliance checklist).</p>
+<p><strong>Risk register lacks defined review frequency.</strong></p>
+<h3 id='s19'><em><strong>Clause 7 – Competence &amp; Resources</strong></em></h3>
+<p>Defined roles: Product Manager, QA Manager, Medical Lead.</p>
+<p>Testing tools and automation frameworks are implemented.</p>
+<p><strong>No documented training plan for regulatory updates.</strong></p>
+<h3 id='s20'><em><strong> </strong></em><em><strong>Clause 8 – Operational Control</strong></em></h3>
+<p><strong>Design &amp; Development Control</strong></p>
+<p>Acceptance criteria defined using Gherkin.</p>
+<p>Requirement Traceability Matrix maintained.</p>
+<p>Peer reviews are conducted.</p>
+<p><strong>Medical validation sign-off </strong><strong>is not</strong><strong> consistently documented</strong>.</p>
+<p><strong>Testing Process</strong></p>
+<p>Functional, usability, and regression testing performed.</p>
+<p>KPIs tracked: defect leakage, test coverage.</p>
+<p><strong>Accessibility validation </strong><strong>is not</strong><strong> formally measured</strong>.</p>
+<p><strong>Supplier Management</strong></p>
+<p>Cloud and video API providers identified.</p>
+<p><strong>No formal re-evaluation schedule </strong><strong>is documented</strong><strong>.</strong></p>
+<h3 id='s21'>Clause 8.7 - Control of Nonconforming Outputs</h3>
+<p>Failed builds and defective releases are quarantined through the QA release gate and defect log before any re-release.</p>
+<p>Improvement needed: the control of nonconforming outputs is not yet formalized as a documented procedure.</p>
+<h3 id='s22'><strong> </strong><em><strong>Clause 9 – Performance Evaluation</strong></em></h3>
+<p>KPIs are defined for testing and sprint predictability.</p>
+<p>Patient satisfaction monitoring is partially implemented.</p>
+<p><strong>No formal quality objectives linked to patient safety metrics.</strong></p>
+<h3 id='s23'>Clause 9.3 - Management Review</h3>
+<p>Management review inputs are available (audit results, KPI performance, risk status, and customer feedback).</p>
+<p>Improvement needed: management reviews are not yet held at planned intervals with documented minutes and actions.</p>
+<h3 id='s24'><em><strong>Clause 10 – Improvement</strong></em></h3>
+<p>Incident handling process defined.</p>
+<p>CAPA process is not formally documented.</p>
+<h2 id='s25'>Findings Register (ISO 19011)</h2>
+<div class='tblwrap'><table>
+<tr><th>#</th><th>Clause</th><th>Objective Evidence Sampled</th><th>Finding Type</th><th>Finding</th></tr>
+<tr><td>F1</td><td>8.3</td><td>Design records / RTM</td><td>Minor NC</td><td>Medical validation sign-off not consistently documented</td></tr>
+<tr><td>F2</td><td>6.1</td><td>Risk register</td><td>Minor NC</td><td>No defined risk-review frequency</td></tr>
+<tr><td>F3</td><td>8.4</td><td>Supplier list</td><td>Minor NC</td><td>No supplier re-evaluation schedule</td></tr>
+<tr><td>F4</td><td>10.2</td><td>Incident log</td><td>Major NC</td><td>No documented CAPA process</td></tr>
+<tr><td>F5</td><td>9.1</td><td>KPI dashboard</td><td>OFI</td><td>Accessibility (WCAG) not formally measured</td></tr>
+<tr><td>F6</td><td>7.2</td><td>Training records</td><td>OFI</td><td>No training plan for regulatory updates</td></tr>
+<tr><td>F7</td><td>9.1</td><td>Quality objectives</td><td>OFI</td><td>No quality objectives linked to patient-safety metrics</td></tr>
+<tr><td>F8</td><td>9.3</td><td>Management review records</td><td>OFI</td><td>Management reviews not held at planned intervals with documented minutes</td></tr>
+<tr><td>F9</td><td>8.7</td><td>Defect log / release gate</td><td>Minor NC</td><td>Control of nonconforming outputs not formally documented as a procedure</td></tr>
+</table></div>
+<p><em>Finding types: Major NC = system absent or broken down; Minor NC = isolated lapse; OFI = opportunity for improvement.</em></p>
+<h2 id='s26'>Summary of Findings</h2>
+<p><strong>Strengths:</strong></p>
+<p>Structured design &amp; development controls</p>
+<p>Strong traceability practices</p>
+<p>Defined QA KPIs</p>
+<p>Risk awareness embedded in development lifecycle</p>
+<p><strong>Opportunities for Improvement:</strong></p>
+<p>Formalize risk review frequency</p>
+<p>Document medical validation approvals</p>
+<p>Implement structured CAPA system</p>
+<p>Define measurable quality objectives</p>
+<p><strong>Overall</strong><strong> </strong><strong>Conclusion:</strong> The QMS demonstrates structured operational control and strong testing practices; however, formalization of risk management, medical validation documentation, and performance monitoring is required for full ISO 9001 alignment.</p>
+<h1 id='s27'>Quality Objectives &amp; KPI Targets (Clause 6.2)</h1>
+<p>The following measurable quality objectives translate the QMS into monitored targets, each with a baseline (Clause 6.2). Progress against these objectives is reviewed during management review (Clause 9.3).</p>
+<div class='tblwrap'><table>
+<tr><th>Objective</th><th>Metric</th><th>Target</th><th>Baseline</th><th>Linked Clause</th></tr>
+<tr><td>Product quality</td><td>Defect leakage rate</td><td>&lt; 3%</td><td>7%</td><td>8.6 / 9.1</td></tr>
+<tr><td>Test effectiveness</td><td>Test coverage</td><td>&gt; 90%</td><td>78%</td><td>8.6</td></tr>
+<tr><td>Availability</td><td>Uptime</td><td>&gt;= 99.5%</td><td>98.9%</td><td>8.1</td></tr>
+<tr><td>Patient safety</td><td>Critical defect escape rate</td><td>0 per release</td><td>1-2</td><td>8.3</td></tr>
+<tr><td>Responsiveness</td><td>MTTR (restore)</td><td>&lt; 4 h</td><td>9 h</td><td>10.2</td></tr>
+<tr><td>Satisfaction</td><td>Patient satisfaction (CSAT)</td><td>&gt;= 4.5 / 5</td><td>4.1 / 5</td><td>9.1.2</td></tr>
+</table></div>
+<h1 id='s28'>Sample Risk Register</h1>
+<h2 id='s29'>Risk Scoring Methodology</h2>
+<p>Risk Scoring Methodology: Each risk is rated as Impact x Likelihood using the 3x3 matrix below (Low / Medium / High). Risk Level reflects the inherent risk before controls; Residual Risk is the level remaining after the listed mitigations are applied. Any residual risk rated Medium or higher is tracked at the defined review frequency.</p>
+<div class='tblwrap'><table>
+<tr><th></th><th>Likelihood: Low</th><th>Likelihood: Medium</th><th>Likelihood: High</th></tr>
+<tr><td>Impact: High</td><td>Medium</td><td>High</td><td>High</td></tr>
+<tr><td>Impact: Medium</td><td>Low</td><td>Medium</td><td>High</td></tr>
+<tr><td>Impact: Low</td><td>Low</td><td>Low</td><td>Medium</td></tr>
+</table></div>
+<div class='tblwrap'><table>
+<tr><th>Risk ID</th><th>Risk Description</th><th>Impact</th><th>Likelihood</th><th>Risk Level</th><th>Control/ Mitigation</th><th>Residual Risk</th><th>Owner</th><th>Review Frequency</th></tr>
+<tr><td>R1</td><td>Data breach of patient records</td><td>High</td><td>Medium</td><td>High</td><td>MFA, encryption, secure cloud provider</td><td>Medium</td><td>Security Lead</td><td>Quarterly</td></tr>
+<tr><td>R2</td><td>Incorrect prescription UX bug</td><td>High</td><td>Low</td><td>Medium</td><td>UAT including the designer, medical validation sign-off</td><td>Low</td><td>QA Team</td><td>Per release</td></tr>
+<tr><td>R3</td><td>App downtime/ crashing during consultation</td><td>High</td><td>Medium</td><td>High</td><td>Uptime monitoring</td><td>Medium</td><td>DevOps Lead</td><td>Monthly</td></tr>
+<tr><td>R4</td><td>Functional bugs in eRx feature</td><td>Medium</td><td>Medium</td><td>Medium</td><td>Regression Testing</td><td>Low</td><td>QA Team</td><td>Per Sprint</td></tr>
+<tr><td>R5</td><td>Regulatory Non-compliance</td><td>High</td><td>Low</td><td>Medium</td><td>Compliance checklist and Audit review</td><td>Low</td><td>Auditor</td><td>Biannual</td></tr>
+</table></div>
+<h1 id='s30'>Improvement Roadmap (3-6 Months plan)</h1>
+<h3 id='s31'><strong>Phase 1 – Immediate (Month 1)</strong></h3>
+<p>Formalize Risk Register review schedule</p>
+<p>Implement documented Medical Validation sign-off process</p>
+<p>Define Quality Objectives (e.g., defect leakage &lt; 3%)</p>
+<p>Create CAPA template</p>
+<p>Deliverable:</p>
+<p>Approved risk review SOP</p>
+<p>Medical approval workflow</p>
+<h3 id='s32'><strong>Phase 2 – Short Term (Months 2–3)</strong></h3>
+<p>Implement structured Supplier Evaluation process</p>
+<p>Introduce Accessibility Compliance Testing Report (WCAG validation)</p>
+<p>Launch KPI dashboard for:</p>
+<p>Defect leakage</p>
+<p>MTTR</p>
+<p>Uptime %</p>
+<p>Patient satisfaction score</p>
+<p>Deliverable:</p>
+<p>Supplier re-evaluation checklist</p>
+<p>Accessibility audit report template</p>
+<h3 id='s33'><strong>Phase 3 – Mid-Term (Months 4–6)</strong></h3>
+<p>Conduct formal Internal QMS Review</p>
+<p>Perform Management Review (Clause 9.3 simulation)</p>
+<p>Introduce Continuous Improvement log</p>
+<p>Automate performance monitoring dashboards</p>
+<p>Deliverable:</p>
+<p>Management Review Report</p>
+<p>Improvement Action Tracker</p>
+<footer>Generated from ISO9001-QMS-Audit-Telemedicine-App.docx | Akhila N Pillai</footer>
+</body></html>
